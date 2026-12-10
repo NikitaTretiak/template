@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: software
+title: PROJECT_NAME
+message: If you use this software, please cite the original author.
+authors:
+  - alias: NikitaTretiak
+    given-names: Nikita
+    family-names: Tretiak
+repository-code: https://github.com/NikitaTretiak/PROJECT_NAME
+url: https://github.com/NikitaTretiak/PROJECT_NAME
+license: AGPL-3.0-or-later
+version: 1.0.0
+date-released: '2026-12-10'

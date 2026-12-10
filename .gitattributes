@@ -1,0 +1,16 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.woff2 binary
+*.luac binary
+*.so binary
+*.dll binary
+*.exe binary
+.github export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
