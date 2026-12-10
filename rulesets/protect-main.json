@@ -1,0 +1,28 @@
+{
+  "id": 29191678,
+  "name": "protect-main",
+  "target": "branch",
+  "source_type": "Repository",
+  "source": "NikitaTretiak/template",
+  "enforcement": "active",
+  "conditions": {
+    "ref_name": {
+      "exclude": [],
+      "include": [
+        "~DEFAULT_BRANCH"
+      ]
+    }
+  },
+  "rules": [
+    {
+      "type": "deletion"
+    },
+    {
+      "type": "non_fast_forward"
+    },
+    {
+      "type": "required_signatures"
+    }
+  ],
+  "bypass_actors": []
+}
